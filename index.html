@@ -14,63 +14,115 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: #ffffff;
       color: #111827;
-      padding: 8px;
+      padding: 14px 10px;
     }
-    .certificate {
-      max-width: 340px;
+    .page {
+      max-width: 380px;
       margin: 0 auto;
     }
     .header {
       text-align: center;
-      margin-bottom: 6px;
+      margin-bottom: 10px;
     }
     .header h1 {
-      font-size: 0.9rem;
+      font-size: 1rem;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
-      line-height: 1.2;
+      margin-bottom: 3px;
     }
     .header p {
-      font-size: 0.6rem;
+      font-size: 0.65rem;
       font-weight: 700;
       letter-spacing: 0.02em;
       text-transform: uppercase;
-      color: #374151;
-      margin-top: 1px;
+      color: #1f2937;
     }
     table {
       width: 100%;
       border-collapse: collapse;
       border: 1px solid #d1d5db;
-      font-size: 0.7rem;
-      line-height: 1.15;
+      font-size: 0.72rem;
+      line-height: 1.2;
     }
     thead th {
       background-color: #f3f4f6;
       text-align: left;
-      padding: 3px 6px;
+      padding: 4px 7px;
       font-weight: 700;
       border-bottom: 1px solid #d1d5db;
     }
     tbody td {
-      padding: 3px 6px;
+      padding: 4px 7px;
       border-bottom: 1px solid #e5e7eb;
+      vertical-align: middle;
     }
     tbody tr:last-child td {
       border-bottom: none;
     }
     tbody td:first-child {
-      width: 44%;
-      color: #374151;
+      width: 42%;
+      color: #1f2937;
     }
     tbody td:last-child {
-      width: 56%;
-      font-weight: 500;
+      width: 58%;
       color: #111827;
       word-break: break-word;
     }
     .generated {
-      margin-top: 4px;
-      font-size: 0
-      
+      margin-top: 6px;
+      font-size: 0.65rem;
+      color: #374151;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="header">
+      <h1>AIS Certificate</h1>
+      <p>Annual Inspection Certificate</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Field</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Serial Number</td>
+          <td>AIS-22-22-020000012775</td>
+        </tr>
+        <tr>
+          <td>Plate Number</td>
+          <td>OR-01-59741</td>
+        </tr>
+        <tr>
+          <td>Chassis Number</td>
+          <td>MD2A25BZ75WL72709</td>
+        </tr>
+        <tr>
+          <td>Bolo Plate</td>
+          <td>OR</td>
+        </tr>
+        <tr>
+          <td>Bolo Year</td>
+          <td>2019</td>
+        </tr>
+        <tr>
+          <td>Service Place</td>
+          <td>Adama</td>
+        </tr>
+        <tr>
+          <td>Bolo Number</td>
+          <td>0081723</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="generated">Generated on: 2026-12-04 08:39:24</p>
+  </main>
+</body>
+</html>
